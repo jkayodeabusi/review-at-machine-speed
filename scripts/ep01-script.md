@@ -3,8 +3,8 @@ Target: 12–14 min · Branch: ep1-factory · Estimated: about 11:01 · Delivery
 
 > NOTES FOR JOHN, NOT READ ALOUD
 > 1. You record yourself only, in OBS. Every [SCENE] is built afterwards from a real run on ep1-factory (re-run 30 Nov 2026). You never run a command on camera. The checklist is projects/code-review-at-machine-speed/ep01/recording-checklist.md.
-> 2. The cold open's first scene needs your coding agent's real reply to the prompt, from one run off camera. If it writes a company-scoped query, keep that result and change "The agent wrote the code." to fit what happened.
-> 3. The review agent's comment (cold open, and "All three together") needs one real run off camera, on a pull request from ep1-factory into ep1-base. "It asked for a 404 on a missing invoice" and "The review agent approved it" are what the brief predicts. Match them to what your agent writes before you record.
+> 2. The cold open's first scene needs your coding agent's real reply to the prompt, from one fresh session in the clean folder C:\Users\jkayo\invoicing-agent-run (never the video repo, which explains the bug). If it writes a company-scoped query, keep that result and change "The agent wrote the code." to fit what happened.
+> 3. The review agent's comment (cold open, and "All three together") needs one real run off camera, on a pull request from add-invoice-endpoint into main in a private GitHub copy of the clean folder. "It asked for a 404 on a missing invoice" and "The review agent approved it" are what the brief predicts. Match them to what your agent writes before you record.
 > 4. The numbers beat is cut. The brief asks for 45 seconds of figures dated November 2026 with sources, and neither the brief nor the repo has them. Send them with sources to put it back.
 > 5. Runtime: about 11:01 to read against a 12–14 min target. Every runbook step is in it. The gap is mostly the cut numbers beat (45 s in the brief). Built scenes usually add a little on top of the read time, so the finished cut should land near 12. If it comes in short, the numbers beat is the place to add.
 > 6. Classify nothing in this episode, and do not hint at the fix. The promise is the only forward reference.
@@ -24,7 +24,7 @@ Target: 12–14 min · Branch: ep1-factory · Estimated: about 11:01 · Delivery
 
 [HOLD: 8 seconds, no voice]
 
-[SCENE: scene-diff. Pull request ep1-factory into ep1-base, the review agent's comment and its approval. NEEDS YOUR RUN (note 3): the real comment, word for word, with agent name, version and date]
+[SCENE: scene-diff. Pull request add-invoice-endpoint into main, in the clean repo: the agent's change, the review agent's comment and its verdict. NEEDS YOUR RUN (note 3): the real comment, word for word, with agent name, version and date]
 
 [HOLD: 12 seconds, no voice]
 
